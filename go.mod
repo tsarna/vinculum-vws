@@ -5,7 +5,7 @@ go 1.26.0
 require go.uber.org/zap v1.28.0
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/stretchr/testify v1.12.1
 	github.com/tsarna/vinculum-bus v0.22.0
 	go.opentelemetry.io/otel v1.48.0
